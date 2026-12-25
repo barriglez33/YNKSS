@@ -1,5 +1,54 @@
 [
   {
+    "id": "2bf5e75dde9a908d840f",
+    "title": "3 Yankees players generated trade interest before MLB lockout",
+    "source": "Larry Brown Sports",
+    "author": "Matt Wadleigh",
+    "url": "https://larrybrownsports.com/baseball/3-yankees-generated-trade-interest-will-warren/783752",
+    "published_iso": "2026-12-25T16:25:24+00:00",
+    "published_rfc2822": "Fri, 25 Dec 2026 16:25:24 +0000",
+    "body": "The New York Yankees needed to make some moves in free agency, although it was a bit of a quiet month before the MLB lockout began.\nThe Yankees did sign infielder Luis Arraez to a three-year contract, and reliever David Bednar returned. As it turns out, more moves could be coming.\nThe Yankees did field some trade interest in several players before the MLB lockout, according to a report from Jon Heyman of The New York Post.\nHeyman said that the Yankees were “getting mega hits” on starting pitchers Will Warren and Ryan Weathers. He also mentioned that young outfielder Jasson Dominguez is “drawing interest,” although Heyman said the Yankees would be selling low on him.\nThis past January, the Yankees sent four prospects to the Miami Marlins to acquire Weathers, and he went 5-8 with a 3.60 ERA this season.\nWarren, meanwhile, has been in the Bronx since making his MLB debut in 2024. In 2026, he had his best season of his short career, going 11-6 with a 3.92 ERA in 32 regular-season appearances.\nIn fact, Bob Nightengale of USA Today even reported that the San Diego Padres rejected a trade offer that would’ve sent Warren to San Diego in exchange for Adrian Morejon.\nAs for Dominguez, he has had an up and down time in the Bronx, going .225 with 6 home runs and 14 RBIs in 2026 in 57 games, but again, the Yankees might not get much for him this time.\nCurrently, the lockout is underway, but when it ends, the Yankees might be working the phones to see if they can switch things up in the trade front involving one or two of these players.",
+    "article_date": "2026-12-25",
+    "tracked_people": [
+      {
+        "name": "Will Warren",
+        "role": "Starting Pitcher",
+        "status": "Active",
+        "type": "player",
+        "id": 21,
+        "batch": 1
+      },
+      {
+        "name": "David Bednar",
+        "role": "Relief Pitcher",
+        "status": "Active",
+        "type": "player",
+        "id": 22,
+        "batch": 1
+      },
+      {
+        "name": "Jasson Domínguez",
+        "role": "Outfielder",
+        "status": "60-day Injured List",
+        "type": "player",
+        "id": 29,
+        "batch": 2
+      }
+    ],
+    "source_languages": [],
+    "source_countries": [
+      "US English"
+    ],
+    "discovery_sources": [
+      "Google News"
+    ],
+    "original_title": "3 Yankees players generated trade interest before MLB lockout",
+    "original_body": "The New York Yankees needed to make some moves in free agency, although it was a bit of a quiet month before the MLB lockout began.\nThe Yankees did sign infielder Luis Arraez to a three-year contract, and reliever David Bednar returned. As it turns out, more moves could be coming.\nThe Yankees did field some trade interest in several players before the MLB lockout, according to a report from Jon Heyman of The New York Post.\nHeyman said that the Yankees were “getting mega hits” on starting pitchers Will Warren and Ryan Weathers. He also mentioned that young outfielder Jasson Dominguez is “drawing interest,” although Heyman said the Yankees would be selling low on him.\nThis past January, the Yankees sent four prospects to the Miami Marlins to acquire Weathers, and he went 5-8 with a 3.60 ERA this season.\nWarren, meanwhile, has been in the Bronx since making his MLB debut in 2024. In 2026, he had his best season of his short career, going 11-6 with a 3.92 ERA in 32 regular-season appearances.\nIn fact, Bob Nightengale of USA Today even reported that the San Diego Padres rejected a trade offer that would’ve sent Warren to San Diego in exchange for Adrian Morejon.\nAs for Dominguez, he has had an up and down time in the Bronx, going .225 with 6 home runs and 14 RBIs in 2026 in 57 games, but again, the Yankees might not get much for him this time.\nCurrently, the lockout is underway, but when it ends, the Yankees might be working the phones to see if they can switch things up in the trade front involving one or two of these players.",
+    "rss_title": "3 Yankees players generated trade interest before MLB lockout",
+    "rss_body": "The New York Yankees needed to make some moves in free agency, although it was a bit of a quiet month before the MLB lockout began.\nThe Yankees did sign infielder Luis Arraez to a three-year contract, and reliever David Bednar returned. As it turns out, more moves could be coming.\nThe Yankees did field some trade interest in several players before the MLB lockout, according to a report from Jon Heyman of The New York Post.\nHeyman said that the Yankees were “getting mega hits” on starting pitchers Will Warren and Ryan Weathers. He also mentioned that young outfielder Jasson Dominguez is “drawing interest,” although Heyman said the Yankees would be selling low on him.\nThis past January, the Yankees sent four prospects to the Miami Marlins to acquire Weathers, and he went 5-8 with a 3.60 ERA this season.\nWarren, meanwhile, has been in the Bronx since making his MLB debut in 2024. In 2026, he had his best season of his short career, going 11-6 with a 3.92 ERA in 32 regular-season appearances.\nIn fact, Bob Nightengale of USA Today even reported that the San Diego Padres rejected a trade offer that would’ve sent Warren to San Diego in exchange for Adrian Morejon.\nAs for Dominguez, he has had an up and down time in the Bronx, going .225 with 6 home runs and 14 RBIs in 2026 in 57 games, but again, the Yankees might not get much for him this time.\nCurrently, the lockout is underway, but when it ends, the Yankees might be working the phones to see if they can switch things up in the trade front involving one or two of these players.",
+    "translation_status": "fallback_original"
+  },
+  {
     "id": "9b4efd58e3319f9cbc3b",
     "title": "Lou Gehrig y su inolvidable marca de 2,130 juegos",
     "source": "Momento Deportivo RD",
